@@ -1,0 +1,19 @@
+{
+  "name": "erlc-ai-chatbot",
+  "version": "1.0.0",
+  "scripts": {
+    "bot": "node bot/index.js",
+    "website": "node website/server.js"
+  },
+  
+  "dependencies": {
+    "discord.js": "^14.15.3",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "openai": "^4.0.0",
+    "ejs": "^3.1.9"
+  },
+  "scripts": {
+    "start": "node website/server.js"
+  }
+}

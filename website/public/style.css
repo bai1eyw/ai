@@ -1,0 +1,195 @@
+/* =====================================================
+   DispatchAI Website Styles
+   Clean • Dark • Discord-style • Verification-safe
+   ===================================================== */
+
+/* Reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Base */
+body {
+  background: linear-gradient(180deg, #0b0f1a, #090d16);
+  color: #e6e6e6;
+  font-family: "Segoe UI", Arial, sans-serif;
+  line-height: 1.6;
+  padding: 24px;
+}
+
+/* Links */
+a {
+  color: #4f8cff;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* Header */
+header {
+  text-align: center;
+  margin-bottom: 48px;
+}
+
+header h1 {
+  font-size: 2.6rem;
+  color: #4f8cff;
+  margin-bottom: 8px;
+}
+
+header p {
+  color: #b5c0ff;
+  font-size: 1.1rem;
+}
+
+/* Cards */
+.card {
+  background: rgba(17, 22, 42, 0.9);
+  border: 1px solid #1f2a44;
+  border-radius: 14px;
+  padding: 24px;
+  margin: 0 auto 24px auto;
+  max-width: 900px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+}
+
+.card h2 {
+  margin-bottom: 12px;
+  color: #ffffff;
+}
+
+.card p {
+  color: #cfd6ff;
+}
+
+.card ul {
+  margin-top: 10px;
+  padding-left: 20px;
+}
+
+.card li {
+  margin-bottom: 8px;
+}
+
+/* Buttons */
+.button {
+  display: inline-block;
+  background: linear-gradient(135deg, #4f8cff, #6ea0ff);
+  color: #ffffff;
+  padding: 14px 22px;
+  border-radius: 10px;
+  font-weight: 600;
+  margin: 24px auto;
+  text-align: center;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(79, 140, 255, 0.35);
+}
+
+/* Dashboard-specific */
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+/* Footer */
+footer {
+  margin-top: 80px;
+  padding-top: 24px;
+  border-top: 1px solid #1f2a44;
+  text-align: center;
+  color: #8892c6;
+  font-size: 0.9rem;
+}
+
+footer a {
+  margin: 0 6px;
+}
+
+/* Utility */
+.center {
+  text-align: center;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  header h1 {
+    font-size: 2.1rem;
+  }
+
+  .card {
+    padding: 18px;
+  }
+
+  .button {
+    width: 100%;
+  }
+}
+.hero {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.hero.small {
+  margin-bottom: 40px;
+}
+
+.hero h1 {
+  font-size: 3rem;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 24px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.status {
+  font-weight: bold;
+}
+
+.status.online {
+  color: #4cff88;
+}
+
+.status.good {
+  color: #4f8cff;
+}
+
+/* Animations */
+.fade-in {
+  opacity: 0;
+  transform: translateY(15px);
+  animation: fadeIn 0.6s ease forwards;
+}
+
+@keyframes fadeIn {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+/* Dark Mode Toggle */    
+.toggle-switch {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  width: 50px;
+  height: 25px;
+  background: #1f2a44;
+  border-radius: 15px;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
